@@ -3,7 +3,7 @@
 <details>
 <summary>📝데일리 스크럼</summary>
 <ul>
-<li>7월 8일 월요일</li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-8%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">7월 8일 월요일</a></li>
 <li>7월 9일 화요일</li>
 <li>7월 10일 수요일</li>
 <li>7월 11일 목요일</li>
