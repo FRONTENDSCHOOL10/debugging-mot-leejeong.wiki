@@ -3,7 +3,7 @@
 <details>
 <summary>📝데일리 스크럼</summary>
 <ul>
-<li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-8%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">7월 8일 월요일</a></li>
+<li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-8%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">7월 8일 월요일</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-9%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">7월 9일 화요일</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-10%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">7월 10일 수요일</a></li>
 <li><a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/7%EC%9B%94-11%EC%9D%BC-%EB%AA%A9%EC%9A%94%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">7월 11일 목요일</a></li>
