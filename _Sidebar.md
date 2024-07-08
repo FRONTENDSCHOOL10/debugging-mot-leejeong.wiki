@@ -21,4 +21,4 @@
 
 # 🤝Rules
 ### <a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/git-convention">git convention</a>
-### <a href="">code rules</a>
+### <a href="https://github.com/FRONTENDSCHOOL10/debugging-mot-leejeong/wiki/code-rules">code rules</a>
