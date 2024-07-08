@@ -18,3 +18,6 @@
 </ul>
 </div>
 </details>
+# 🤝Rules
+## <a href="">git convention</a>
+## <a href="">code rules</a>
